@@ -18,6 +18,7 @@ export async function ask(question) {
     body: JSON.stringify({
       model: process.env.LLM_MODEL,
       messages: [{role: "system", content: SYSTEM}, {role: "user", content: question}], 
+      reasoning_effort: "low",
     }),
   });
   
